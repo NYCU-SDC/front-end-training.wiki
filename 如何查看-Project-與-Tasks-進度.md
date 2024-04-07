@@ -1,5 +1,3 @@
-> Welcome to the front-end-training wiki!
-
 ## STEP 1
 
 開啟 [front-end-training](https://github.com/NYCU-SDC/front-end-training)。
