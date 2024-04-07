@@ -1,6 +1,6 @@
 > Welcome to the front-end-training wiki!
 
-## How to check your task schedule
+## 如何查看 Project 與 Tasks 進度？
 
 ### STEP 1
 
